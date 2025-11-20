@@ -1,0 +1,8 @@
+C:\Users\user1\Desktop\SqlProject2\SqlProject2\bin\Debug\SqlProject2.exe.config
+C:\Users\user1\Desktop\SqlProject2\SqlProject2\bin\Debug\SqlProject2.exe
+C:\Users\user1\Desktop\SqlProject2\SqlProject2\bin\Debug\SqlProject2.pdb
+C:\Users\user1\Desktop\SqlProject2\SqlProject2\obj\Debug\SqlProject2.csproj.AssemblyReference.cache
+C:\Users\user1\Desktop\SqlProject2\SqlProject2\obj\Debug\SqlProject2.csproj.CoreCompileInputs.cache
+C:\Users\user1\Desktop\SqlProject2\SqlProject2\obj\Debug\SqlProject2.exe
+C:\Users\user1\Desktop\SqlProject2\SqlProject2\obj\Debug\SqlProject2.pdb
+C:\Users\user1\Desktop\SqlProject2\SqlProject2\obj\Debug\SqlProject2.exe.config
